@@ -1,0 +1,17 @@
+.heading {
+    
+    color: red;
+}
+
+p{
+    color: rgb(244, 245, 255);
+    font-style: italic;
+    font-size: 20px;
+}
+
+.card{
+    background-color: rgb(61, 68, 134);
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+}
